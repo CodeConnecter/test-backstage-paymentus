@@ -1,0 +1,26 @@
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: paymentus-service-api
+  description: "OpenAPI spec for paymentus-service"
+  annotations:
+    github.com/project-slug: testdemorepo/paymentus-service
+spec:
+  type: openapi
+  lifecycle: production
+  owner: group:default/platform-engineering
+  system: system:default/unisys
+  definition: |
+    openapi: "3.0.3"
+    info:
+      title: "paymentus-service API"
+      description: "this is a test repo"
+      version: "1.0.0"
+    paths:
+      /health:
+        get:
+          summary: Health check
+          operationId: healthCheck
+          responses:
+            '200':
+              description: Service is healthy
